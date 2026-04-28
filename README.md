@@ -19,5 +19,5 @@ The raw meteorological data was obtained from the National Aeronautics and Space
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YourUsername/your-repo-name.git](https://github.com/YourUsername/your-repo-name.git)
-   cd your-repo-name
+   git clone [https://github.com/ifty-rahman11/solar-wind-complementary-hybrid-system-feasibility-analysis.git](https://github.com/ifty-rahman11/solar-wind-complementary-hybrid-system-feasibility-analysis.git)
+   cd solar-wind-complementary-hybrid-system-feasibility-analysis
